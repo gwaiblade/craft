@@ -88,3 +88,10 @@ Pure white background, no text, no graphics, no props. Items that ship in the bo
 Non-generative maskers, roughly in order of control: Adobe Photoshop (Select Subject + Refine Edge), PhotoRoom Pro, ClipDrop Background Remover, Remove.bg.
 
 An agent should select whatever segmentation or matting tool it has that outputs an alpha mask, then rely on the step-3 verification rather than on the tool's reputation.
+
+---
+
+## Version history
+
+- v2.0 — 2026-07-10 — Rewritten as `product-image-extraction` (verification-gated integrity: extraction, not recreation) and folder renamed from `remove-background`. History block added 2026-12-18 from git; content unchanged.
+- v1.0 — 2026-07-05 — Initial skill `remove-background`, first entry in craft.
